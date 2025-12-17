@@ -1,0 +1,97 @@
+[
+  {
+    "model": "models/gemini-1.5-flash-latest",
+    "status": "\u2705 OK",
+    "response_time_sec": 25.759
+  },
+  {
+    "model": "models/gemini-1.5-flash",
+    "status": "\u2705 OK",
+    "response_time_sec": 5.246
+  },
+  {
+    "model": "models/gemini-1.5-flash-002",
+    "status": "\u2705 OK",
+    "response_time_sec": 4.522
+  },
+  {
+    "model": "models/gemini-1.5-flash-8b",
+    "status": "\u2705 OK",
+    "response_time_sec": 3.977
+  },
+  {
+    "model": "models/gemini-1.5-flash-8b-001",
+    "status": "\u2705 OK",
+    "response_time_sec": 2.992
+  },
+  {
+    "model": "models/gemini-1.5-flash-8b-latest",
+    "status": "\u2705 OK",
+    "response_time_sec": 3.0
+  },
+  {
+    "model": "models/gemini-1.5-pro",
+    "status": "\u2705 OK",
+    "response_time_sec": 2.997
+  },
+  {
+    "model": "models/gemini-1.5-pro-002",
+    "status": "\u2705 OK",
+    "response_time_sec": 3.257
+  },
+  {
+    "model": "models/gemini-1.5-pro-latest",
+    "status": "\u2705 OK",
+    "response_time_sec": 3.498
+  },
+  {
+    "model": "models/gemini-2.0-flash",
+    "status": "\u2705 OK",
+    "response_time_sec": 3.749
+  },
+  {
+    "model": "models/gemini-2.0-flash-001",
+    "status": "\u2705 OK",
+    "response_time_sec": 2.55
+  },
+  {
+    "model": "models/gemini-2.0-flash-lite",
+    "status": "\u2705 OK",
+    "response_time_sec": 2.449
+  },
+  {
+    "model": "models/gemini-2.0-flash-lite-001",
+    "status": "\u2705 OK",
+    "response_time_sec": 2.766
+  },
+  {
+    "model": "models/gemini-2.5-flash",
+    "status": "\u2705 OK",
+    "response_time_sec": 4.485
+  },
+  {
+    "model": "models/gemini-2.5-flash-lite-preview-06-17",
+    "status": "\u2705 OK",
+    "response_time_sec": 3.302
+  },
+  {
+    "model": "models/gemini-2.5-pro",
+    "status": "\u2705 OK",
+    "response_time_sec": 9.949
+  },
+  {
+    "model": "models/gemini-2.5-pro-preview-06-05",
+    "status": "\u2705 OK",
+    "response_time_sec": 9.254
+  },
+  {
+    "model": "models/gemini-2.5-pro-preview-05-06",
+    "status": "\u2705 OK",
+    "response_time_sec": 9.746
+  },
+  {
+    "model": "models/gemini-2.5-flash-preview-05-20",
+    "status": "\u2705 OK",
+    "response_time_sec": 12.496
+  }
+]
